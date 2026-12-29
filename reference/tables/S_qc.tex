@@ -1,0 +1,17 @@
+\begin{table}[H]\centering\small
+\caption{Sensitivity of external results to the 500-UMI floor. The same donors are scored under both filters.}\label{tab:S_qc}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{With floor (primary)} & \multicolumn{4}{c}{Without floor} \\ Model & AUROC & Brier & Log loss & AUROC (95\% CI) & Holm $p$ & Brier & Log loss\\
+\midrule
+CACE & 0.553 & 0.465 & 2.421 & 0.477 (0.23--0.72) & 1.000 & 0.467 & 2.427 \\
+CACE, hard gate & 0.561 & 0.464 & 2.339 & 0.508 (0.25--0.75) & 1.000 & 0.466 & 2.345 \\
+Composition only & 0.523 & 0.473 & 2.642 & 0.485 (0.23--0.73) & 1.000 & 0.476 & 2.650 \\
+State only & 0.758 & 0.232 & 0.655 & 0.765 (0.55--0.94) & 0.128 & 0.229 & 0.647 \\
+Cell-level XGBoost & 0.689 & 0.247 & 0.685 & 0.750 (0.52--0.92) & 0.141 & 0.240 & 0.671 \\
+Pseudobulk logistic & 0.682 & 0.392 & 1.126 & 0.689 (0.45--0.89) & 0.329 & 0.392 & 1.125 \\
+Composition + pseudobulk & 0.689 & 0.477 & 1.935 & 0.705 (0.47--0.91) & 0.329 & 0.477 & 1.935 \\
+Deep Sets & 0.644 & 0.502 & 4.180 & 0.697 (0.46--0.92) & 0.329 & 0.502 & 4.179 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,305 @@
+{
+ "frozen_on": "2026-11-17T23:59:07",
+ "code_sha256": {
+  "cace_lib.py": "37dd438bb2dca82388e3efb186cfa57c0550f79b7f839707974f3aace1ebdab1",
+  "external_lib.py": "d160cf1bd6b6a8dd9e332b13d005468e75f324627d1f7806ddfcecacb0d6b78c",
+  "external_data.py": "33e766172aae5387021d8b43531abd6cbc0dbe094792345aec7ec21d13cf2449",
+  "phase81_external_eval.py": "5a6d6c2656ac7618b40ea61e51a9d44d09446dcd46ad0fbe87d557e4fdd30c3e",
+  "phase70_cace_main.py": "94793c081aa4df8b9c26fa35baacaeaee6de0d3476ecc9f58a3fedf4a4054378",
+  "phase54_annotate_celltypes.py": "3213a760cc5ffe301a76f79a85090647fb5664df568e6a0e0827520d9bc1dd8f",
+  "phase63_baselines_lodo.py": "a94b921c2fea0a9bc6a8b18e227b5072afdd8b3abb4b2e27ce64806262b18405",
+  "phase64_fusion_investigation.py": "aa7a91e3019e0d31f6dfd2e667331cdcda209f1cca66717d207973f966911a71",
+  "phase65_B6_deepsets.py": "f328ff6d95128968818ab09532c36273083bd104694939efe27bb291dbb2a126",
+  "phase43_lodo_xgboost.py": "234c49b383dd800c1699f3954e3aa286f0b446f9b1539978fed7b832cf140d38",
+  "stage2_lib.py": "740a5b443e217e9b3b7d8a8200be80c83533558e6c50db2447af36706b82ddcc",
+  "lodo_utils.py": "6b4f6d408c03a0b9f83ac0e515378c87fcda544cd9b633b8fd48453ca4f0df52",
+  "prep_utils.py": "005f5b221171acfb12aefddf18d2846bd0f7e06886f3fcef8b7f09f963335b65",
+  "phase32_preprocess_each.py": "40b4d701388f454cb5ee6cb2809c8e5ea54545ad58bc836bc64ffecf64345f79",
+  "phase80_gse316832_prepare.py": "5a6b92d62a2064e7c733fcee53887ff07654464a3ba1f3c5f35b9004042dda4b",
+  "phase84_cell_quality.py": "5c9d3005f8d10dcf68a74e497fa9f41579903090e30780349d015db6305b7b44",
+  "phase85_make_legacy_alias.py": "7c3225838cac429063206ecf3e9f73109c465863719aaeaf9bca8b9a0f3969dd"
+ },
+ "missing_files": [],
+ "records_sha256": {
+  "Freeze_Decision_Record.md": "5f2454646b4131161323f1786b3eabd6c35f9431d211544f031a4607ab1d04a6",
+  "Module_Review_Record.md": "814867ae5f030894f0aea72a768cab4be42cab1ab398573a73ff10752b7a821a"
+ },
+ "spec_sha256": "d817554628d497bdce1c48ce52f525e73e46f87104fc066e1fa9373718309339",
+ "cace": {
+  "primary": {
+   "lam_c": 1.0,
+   "lam_s": 10.0,
+   "kappa": 50.0
+  },
+  "alpha": 0.5,
+  "min_cells": 20,
+  "min_type_frac": 0.5,
+  "min_prop": 0.005,
+  "unassigned": "U1 exclude",
+  "threshold": 0.5,
+  "module_hash": "c19d16536ed1",
+  "modules": {
+   "IFNG_response": [
+    "STAT1",
+    "IRF1",
+    "GBP1",
+    "GBP2",
+    "GBP4",
+    "GBP5",
+    "CXCL9",
+    "CXCL10",
+    "CXCL11",
+    "IDO1",
+    "SOCS1",
+    "ICAM1",
+    "CIITA",
+    "WARS1",
+    "FGL2"
+   ],
+   "IFNA_response": [
+    "ISG15",
+    "IFI6",
+    "IFI27",
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "IFI44",
+    "IFI44L",
+    "MX1",
+    "MX2",
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "OASL",
+    "RSAD2",
+    "XAF1"
+   ],
+   "MHC_I": [
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "HLA-E",
+    "HLA-F",
+    "B2M",
+    "TAP1",
+    "TAP2",
+    "TAPBP",
+    "PSMB8",
+    "PSMB9",
+    "ERAP1",
+    "NLRC5"
+   ],
+   "MHC_II": [
+    "HLA-DRA",
+    "HLA-DRB1",
+    "HLA-DRB5",
+    "HLA-DPA1",
+    "HLA-DPB1",
+    "HLA-DQA1",
+    "HLA-DQB1",
+    "HLA-DMA",
+    "HLA-DMB",
+    "CD74"
+   ],
+   "Cytotoxic": [
+    "GZMA",
+    "GZMB",
+    "GZMH",
+    "GZMK",
+    "PRF1",
+    "GNLY",
+    "NKG7",
+    "CST7",
+    "CCL5",
+    "KLRD1",
+    "KLRK1"
+   ],
+   "T_activation": [
+    "CD69",
+    "ICOS",
+    "CTLA4",
+    "PDCD1",
+    "TIGIT",
+    "LAG3",
+    "IL2RA",
+    "TNFRSF9",
+    "TNFRSF4",
+    "CD28",
+    "CD27",
+    "CXCR6"
+   ],
+   "JAK_STAT": [
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "TYK2",
+    "STAT2",
+    "STAT3",
+    "STAT5A",
+    "STAT5B",
+    "IL2RG",
+    "IL15",
+    "IL15RA",
+    "SOCS3",
+    "PIAS1"
+   ]
+  }
+ },
+ "annotation_config": {
+  "dataset": "GSE212447",
+  "K": 500,
+  "MIN_SCORE": 0.1,
+  "MARGIN": 0.05,
+  "MIN_CELLS_for_profile": 20,
+  "markers": {
+   "Keratinocyte": [
+    "KRT5",
+    "KRT14",
+    "KRT15",
+    "KRT1",
+    "KRT10",
+    "KRT17",
+    "KRT19",
+    "DSP",
+    "PERP",
+    "SFN"
+   ],
+   "Fibroblast": [
+    "DCN",
+    "LUM",
+    "COL1A1",
+    "COL1A2",
+    "COL3A1",
+    "FBLN1",
+    "PDGFRA",
+    "MGP"
+   ],
+   "T_cell": [
+    "CD3D",
+    "CD3E",
+    "CD3G",
+    "CD2",
+    "TRAC",
+    "TRBC1",
+    "TRBC2",
+    "IL7R",
+    "CD8A"
+   ],
+   "NK_cell": [
+    "GNLY",
+    "KLRD1",
+    "KLRF1",
+    "PRF1",
+    "NCAM1",
+    "KLRC1",
+    "GZMB"
+   ],
+   "Dendritic_Langerhans": [
+    "CD1C",
+    "CLEC10A",
+    "FCER1A",
+    "CD207",
+    "CLEC9A",
+    "LAMP3",
+    "CD1A"
+   ],
+   "Macrophage_Monocyte": [
+    "CD14",
+    "CD68",
+    "C1QA",
+    "C1QB",
+    "C1QC",
+    "AIF1",
+    "CSF1R",
+    "LYZ",
+    "CD163"
+   ],
+   "Endothelial": [
+    "PECAM1",
+    "VWF",
+    "CLDN5",
+    "PLVAP",
+    "ACKR1",
+    "AQP1",
+    "EMCN"
+   ],
+   "Smooth_muscle_Pericyte": [
+    "ACTA2",
+    "TAGLN",
+    "MYH11",
+    "RGS5",
+    "PDGFRB",
+    "NOTCH3",
+    "CNN1"
+   ],
+   "Melanocyte": [
+    "PMEL",
+    "MLANA",
+    "TYR",
+    "DCT",
+    "MITF",
+    "TYRP1"
+   ],
+   "B_Plasma": [
+    "MS4A1",
+    "CD79A",
+    "CD79B",
+    "JCHAIN",
+    "MZB1",
+    "IGKC"
+   ],
+   "Mast_cell": [
+    "TPSAB1",
+    "TPSB2",
+    "CPA3",
+    "KIT",
+    "MS4A2",
+    "HDC"
+   ]
+  },
+  "markers_missing_in_dataset": {
+   "Keratinocyte": [],
+   "Fibroblast": [],
+   "T_cell": [],
+   "NK_cell": [],
+   "Dendritic_Langerhans": [],
+   "Macrophage_Monocyte": [],
+   "Endothelial": [],
+   "Smooth_muscle_Pericyte": [],
+   "Melanocyte": [],
+   "B_Plasma": [],
+   "Mast_cell": []
+  },
+  "h5ad_signature": "3322052232:1793768368865879503:dd8a3ca78fdb5028",
+  "note": "per-cell AUCell-style scoring; nothing fitted across cells/donors; disease labels never used"
+ },
+ "qc_policy": "GSE316832: total-UMI floor 500 on all samples (phase32 MIN_COUNTS); legacy min_genes-only preprocessing = sensitivity dataset GSE316832_legacyQC",
+ "mast_policy": "population with <3 detectable frozen markers is removed from the type axis of both cohorts for every model (external_data.disabled_types)",
+ "comparators": [
+  "A3 (CACE without reliability weighting)",
+  "B1",
+  "B4",
+  "F2 (nested C)",
+  "B6 (5 seeds)"
+ ],
+ "interpretation_only": [
+  "A1 composition-only",
+  "A2 state-only"
+ ],
+ "training_cohort": "GSE212447, all 7 donors",
+ "primary_endpoint": "GSE316832: lesional AA vs control, donor-level; non-lesional reported separately",
+ "env": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "module_hash": "c19d16536ed1",
+  "primary": {
+   "lam_c": 1.0,
+   "lam_s": 10.0,
+   "kappa": 50.0
+  }
+ },
+ "rule": "no item may change after GSE316832 is first scored"
+}

@@ -1,0 +1,7 @@
+cell_type,n_dev_CTRL,n_dev_AA,n_ext_CTRL,n_ext_AA,genes,median_R2_cohort,median_R2_class_given_cohort,permutation_null_mean_R2_class,p_class_R2_vs_null
+Endothelial,3,4,11,12,5000,0.271,0.0094,0.0097,0.47
+Fibroblast,3,4,9,11,5000,0.0534,0.016,0.0161,0.415
+Keratinocyte,3,4,11,12,5000,0.4458,0.0152,0.0079,0.005
+Melanocyte,3,4,6,3,5000,0.0664,0.029,0.0306,0.615
+Smooth_muscle_Pericyte,3,4,10,11,5000,0.1116,0.0179,0.015,0.125
+T_cell,3,4,5,8,5000,0.0492,0.0271,0.0237,0.145

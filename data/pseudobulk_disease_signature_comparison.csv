@@ -1,0 +1,7 @@
+cell_type,genes_tested,disease_effect_n,disease_effect_spearman,disease_effect_sign_agreement,n_FDR05_dev,n_FDR05_ext,n_FDR05_both_same_direction
+Endothelial,12005,12005,-0.0919,0.4611,0,0,0
+Fibroblast,12660,12660,0.004,0.5004,0,1,0
+Keratinocyte,12288,12288,0.1347,0.541,0,10,0
+Melanocyte,11442,11442,0.0114,0.5109,0,1,0
+Smooth_muscle_Pericyte,12237,12237,-0.036,0.4933,0,0,0
+T_cell,10649,10649,0.0834,0.5325,0,3,0

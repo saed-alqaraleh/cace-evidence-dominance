@@ -1,0 +1,25 @@
+contrast,lineage_proxy,mean_A,mean_B,hedges_g,g_ci_lo,g_ci_hi,perm_p,q_BH
+cohort effect in controls (ext - dev),frac_T_cell,0.0241,0.0818,-2.793,-7.1455,-1.7874,0.0027,0.0055
+cohort effect in controls (ext - dev),frac_Immune_PTPRC,0.0256,0.1189,-4.0274,-8.9445,-2.8048,0.0027,0.0055
+cohort effect in controls (ext - dev),frac_Keratinocyte,0.5625,0.6102,-0.2432,-1.4183,0.7555,0.6813,0.6813
+cohort effect in controls (ext - dev),frac_Endothelial,0.3034,0.0741,1.5971,1.1433,2.9059,0.022,0.033
+cohort effect in controls (ext - dev),frac_Fibroblast,0.168,0.2832,-1.3114,-3.1159,-0.362,0.0577,0.0692
+cohort effect in controls (ext - dev),frac_Myeloid,0.0316,0.0754,-2.2143,-4.1671,-1.4348,0.0027,0.0055
+cohort effect in AA (ext - dev),frac_T_cell,0.0404,0.348,-2.6347,-14.2671,-0.9592,0.0027,0.0041
+cohort effect in AA (ext - dev),frac_Immune_PTPRC,0.0436,0.4562,-3.4749,-14.9311,-1.9782,0.0011,0.0022
+cohort effect in AA (ext - dev),frac_Keratinocyte,0.552,0.4206,0.7658,-0.1575,1.8355,0.1819,0.1819
+cohort effect in AA (ext - dev),frac_Endothelial,0.2783,0.1128,1.9931,1.2754,3.6079,0.0044,0.0053
+cohort effect in AA (ext - dev),frac_Fibroblast,0.1443,0.3797,-3.1874,-7.1327,-2.337,0.0005,0.0016
+cohort effect in AA (ext - dev),frac_Myeloid,0.0296,0.1939,-6.441,-12.1035,-5.293,0.0005,0.0016
+disease effect in development (AA - CTRL),frac_T_cell,0.348,0.0818,1.2712,0.3453,52.8741,0.1429,0.2143
+disease effect in development (AA - CTRL),frac_Immune_PTPRC,0.4562,0.1189,1.6061,0.7339,129.0895,0.0571,0.1714
+disease effect in development (AA - CTRL),frac_Keratinocyte,0.4206,0.6102,-1.098,-5.8644,0.1021,0.1429,0.2143
+disease effect in development (AA - CTRL),frac_Endothelial,0.1128,0.0741,0.6295,-0.5224,6.0792,0.4571,0.4571
+disease effect in development (AA - CTRL),frac_Fibroblast,0.3797,0.2832,0.732,-0.3876,2.7465,0.3429,0.4114
+disease effect in development (AA - CTRL),frac_Myeloid,0.1939,0.0754,3.5044,2.986,23.1687,0.0286,0.1714
+disease effect in GSE316832 (AA - CTRL),frac_T_cell,0.0404,0.0241,0.5114,-0.2377,1.1876,0.2297,0.7461
+disease effect in GSE316832 (AA - CTRL),frac_Immune_PTPRC,0.0436,0.0256,0.4952,-0.2395,1.1625,0.2487,0.7461
+disease effect in GSE316832 (AA - CTRL),frac_Keratinocyte,0.552,0.5625,-0.0566,-0.9198,0.7515,0.8879,0.8879
+disease effect in GSE316832 (AA - CTRL),frac_Endothelial,0.2783,0.3034,-0.2061,-0.9433,0.6753,0.6333,0.8879
+disease effect in GSE316832 (AA - CTRL),frac_Fibroblast,0.1443,0.168,-0.3532,-1.1847,0.477,0.3926,0.7852
+disease effect in GSE316832 (AA - CTRL),frac_Myeloid,0.0296,0.0316,-0.0988,-1.0495,0.662,0.8081,0.8879

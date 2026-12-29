@@ -1,0 +1,8 @@
+The files in data/, reference/ and figures/ are
+Copyright (c) 2026 Abdulrahman Basil Jiean and Saed Alqaraleh
+and are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+This licence covers the authors' derived scores and statistics. It does not
+extend to the source expression data in GEO (GSE212447, GSE316832), which are
+not included in this repository.

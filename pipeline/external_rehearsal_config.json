@@ -1,0 +1,104 @@
+{
+ "disabled_population_policy": {
+  "populations": [],
+  "rule": "population with <3 detectable frozen markers in the test cohort is removed from the type axis of both cohorts for every model"
+ },
+ "rehearsal": true,
+ "created": "2026-11-17T23:52:23",
+ "test_donors": [
+  "GSE212447:AA4",
+  "GSE212447:C_PB2"
+ ],
+ "n_train_biopsies": 5,
+ "n_test_biopsies": 2,
+ "threshold": 0.5,
+ "models": [
+  "CACE primary",
+  "A3 no reliability weighting",
+  "A1 composition only (interpretation)",
+  "A2 state only (interpretation)",
+  "B4 cell-type pseudobulk + LR",
+  "F2 concatenation + nested C",
+  "B1 cell-level XGBoost"
+ ],
+ "cace_primary": {
+  "lam_c": 1.0,
+  "lam_s": 10.0,
+  "kappa": 50.0
+ },
+ "module_hash": "c19d16536ed1",
+ "timing_s": {
+  "CACE_family_s": 0.2,
+  "B4_F2_s": 0.6,
+  "cell_level_s": 51.1
+ },
+ "total_s": 79.2,
+ "env": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "module_hash": "c19d16536ed1",
+  "primary": {
+   "lam_c": 1.0,
+   "lam_s": 10.0,
+   "kappa": 50.0
+  }
+ },
+ "extra": {
+  "module_genes_present": {
+   "IFNG_response": {
+    "dev": 15,
+    "test": 15,
+    "listed": 15
+   },
+   "IFNA_response": {
+    "dev": 16,
+    "test": 16,
+    "listed": 16
+   },
+   "MHC_I": {
+    "dev": 13,
+    "test": 13,
+    "listed": 13
+   },
+   "MHC_II": {
+    "dev": 10,
+    "test": 10,
+    "listed": 10
+   },
+   "Cytotoxic": {
+    "dev": 11,
+    "test": 11,
+    "listed": 11
+   },
+   "T_activation": {
+    "dev": 12,
+    "test": 12,
+    "listed": 12
+   },
+   "JAK_STAT": {
+    "dev": 13,
+    "test": 13,
+    "listed": 13
+   }
+  },
+  "F2_selected": {
+   "C": 0.01,
+   "inner_logloss": [
+    0.7549,
+    0.8914,
+    1.0838,
+    1.3717
+   ]
+  }
+ },
+ "frozen_protocol_sha256": null,
+ "code_sha256": {
+  "cace_lib.py": "37dd438bb2dca82388e3efb186cfa57c0550f79b7f839707974f3aace1ebdab1",
+  "external_lib.py": "d160cf1bd6b6a8dd9e332b13d005468e75f324627d1f7806ddfcecacb0d6b78c",
+  "external_data.py": "33e766172aae5387021d8b43531abd6cbc0dbe094792345aec7ec21d13cf2449",
+  "phase81_external_eval.py": "5a6d6c2656ac7618b40ea61e51a9d44d09446dcd46ad0fbe87d557e4fdd30c3e"
+ }
+}

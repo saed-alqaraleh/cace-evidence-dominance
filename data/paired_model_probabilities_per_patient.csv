@@ -1,0 +1,49 @@
+model,patient,lesional,nonlesional
+A1 composition only (interpretation),AA_Patient_328,0.0059,0.0004
+A1 composition only (interpretation),AA_Patient_420,0.0007,0.0001
+A1 composition only (interpretation),AA_Patient_432,0.0001,0.0032
+A1 composition only (interpretation),AA_Patient_564,0.3464,0.0126
+A1 composition only (interpretation),AA_Patient_591,0.0005,0.0035
+A1 composition only (interpretation),AA_Patient_722,0.0113,0.0016
+A2 state only (interpretation),AA_Patient_328,0.4286,0.393
+A2 state only (interpretation),AA_Patient_420,0.2811,0.3182
+A2 state only (interpretation),AA_Patient_432,0.5127,0.3784
+A2 state only (interpretation),AA_Patient_564,0.5413,0.3594
+A2 state only (interpretation),AA_Patient_591,0.3193,0.2268
+A2 state only (interpretation),AA_Patient_722,0.3735,0.2683
+A3 no reliability weighting,AA_Patient_328,0.0093,0.0007
+A3 no reliability weighting,AA_Patient_420,0.0016,0.0003
+A3 no reliability weighting,AA_Patient_432,0.0003,0.0041
+A3 no reliability weighting,AA_Patient_564,0.3977,0.0148
+A3 no reliability weighting,AA_Patient_591,0.0012,0.0045
+A3 no reliability weighting,AA_Patient_722,0.0148,0.0026
+B1 cell-level XGBoost,AA_Patient_328,0.5713,0.4907
+B1 cell-level XGBoost,AA_Patient_420,0.5346,0.4908
+B1 cell-level XGBoost,AA_Patient_432,0.3298,0.5073
+B1 cell-level XGBoost,AA_Patient_564,0.425,0.2645
+B1 cell-level XGBoost,AA_Patient_591,0.4826,0.4183
+B1 cell-level XGBoost,AA_Patient_722,0.3447,0.3178
+B4 cell-type pseudobulk + LR,AA_Patient_328,0.16,0.0823
+B4 cell-type pseudobulk + LR,AA_Patient_420,0.0786,0.1445
+B4 cell-type pseudobulk + LR,AA_Patient_432,0.2273,0.2144
+B4 cell-type pseudobulk + LR,AA_Patient_564,0.0815,0.0638
+B4 cell-type pseudobulk + LR,AA_Patient_591,0.1475,0.0578
+B4 cell-type pseudobulk + LR,AA_Patient_722,0.379,0.0726
+B6 Deep Sets (mean of 5 seeds),AA_Patient_328,0.0001,0.0
+B6 Deep Sets (mean of 5 seeds),AA_Patient_420,0.0002,0.0
+B6 Deep Sets (mean of 5 seeds),AA_Patient_432,0.0,0.0369
+B6 Deep Sets (mean of 5 seeds),AA_Patient_564,0.0001,0.0
+B6 Deep Sets (mean of 5 seeds),AA_Patient_591,0.0028,0.0001
+B6 Deep Sets (mean of 5 seeds),AA_Patient_722,0.0007,0.0
+CACE primary,AA_Patient_328,0.0081,0.0009
+CACE primary,AA_Patient_420,0.0013,0.0002
+CACE primary,AA_Patient_432,0.0002,0.0038
+CACE primary,AA_Patient_564,0.3824,0.0153
+CACE primary,AA_Patient_591,0.0009,0.0044
+CACE primary,AA_Patient_722,0.012,0.0023
+F2 concatenation + nested C,AA_Patient_328,0.0366,0.0095
+F2 concatenation + nested C,AA_Patient_420,0.0091,0.0329
+F2 concatenation + nested C,AA_Patient_432,0.0871,0.0761
+F2 concatenation + nested C,AA_Patient_564,0.0098,0.0054
+F2 concatenation + nested C,AA_Patient_591,0.032,0.0044
+F2 concatenation + nested C,AA_Patient_722,0.2639,0.007

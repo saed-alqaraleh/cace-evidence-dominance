@@ -1,0 +1,20 @@
+\begin{table}[H]\centering\small
+\caption{Paired external contrasts for the state-only model and for CACE. Positive AUROC and negative Brier differences favour the first model. Tail areas are Holm-adjusted within metric and are exploratory.}\label{tab:S_pairs}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Contrast & $\Delta$AUROC (95\% CI) & Holm $p$ & $\Delta$Brier (95\% CI) & Holm $p$\\
+\midrule
+State only $-$ CACE & $+$0.205 ($-$0.12 to $+$0.51) & 1.000 & $-$0.233 ($-$0.30 to $-$0.17) & 0.010 \\
+State only $-$ Composition only & $+$0.235 ($-$0.10 to $+$0.55) & 1.000 & $-$0.241 ($-$0.30 to $-$0.18) & 0.010 \\
+State only $-$ Cell-level XGBoost & $+$0.068 ($-$0.27 to $+$0.40) & 1.000 & $-$0.015 ($-$0.07 to $+$0.05) & 1.000 \\
+State only $-$ Pseudobulk logistic & $+$0.076 ($-$0.17 to $+$0.32) & 1.000 & $-$0.160 ($-$0.21 to $-$0.11) & 0.010 \\
+State only $-$ Composition + pseudobulk & $+$0.068 ($-$0.19 to $+$0.31) & 1.000 & $-$0.245 ($-$0.30 to $-$0.19) & 0.010 \\
+State only $-$ Deep Sets & $+$0.114 ($-$0.19 to $+$0.40) & 1.000 & $-$0.271 ($-$0.32 to $-$0.22) & 0.010 \\
+State only $-$ Constant 0.5 & n/a & n/a & $-$0.018 ($-$0.07 to $+$0.03) & 1.000 \\
+CACE $-$ CACE, hard gate & $-$0.008 ($-$0.05 to $+$0.03) & 1.000 & $+$0.001 ($-$0.00 to $+$0.01) & 1.000 \\
+CACE $-$ Composition only & $+$0.030 ($+$0.00 to $+$0.09) & 1.000 & $-$0.008 ($-$0.02 to $-$0.00) & 0.353 \\
+CACE $-$ Cell-level XGBoost & $-$0.136 ($-$0.44 to $+$0.17) & 1.000 & $+$0.218 ($+$0.15 to $+$0.28) & 0.010 \\
+CACE $-$ Constant 0.5 & n/a & n/a & $+$0.215 ($+$0.14 to $+$0.27) & 0.010 \\
+\bottomrule
+\end{tabular}
+\end{table}

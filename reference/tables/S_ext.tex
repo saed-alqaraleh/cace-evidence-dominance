@@ -1,0 +1,19 @@
+\begin{table}[H]\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\caption{External performance with 95\% donor-bootstrap intervals (12 AA, 11 healthy). BAcc, balanced accuracy; $\bar p$, mean predicted probability of AA by diagnosis.}\label{tab:S_ext}
+\begin{tabular}{@{}lccccccrr@{}}
+\toprule
+Model & AUROC (95\% CI) & $p$ & Holm $p$ & BAcc & Brier (95\% CI) & Log loss (95\% CI) & $\bar p_{AA}$ & $\bar p_{HC}$\\
+\midrule
+CACE & 0.553 (0.30--0.79) & 0.350 & 0.991 & 0.500 & 0.465 (0.39--0.52) & 2.421 (1.78--3.07) & 0.071 & 0.047 \\
+CACE, hard gate & 0.561 (0.30--0.80) & 0.330 & 0.991 & 0.500 & 0.464 (0.39--0.52) & 2.339 (1.73--2.95) & 0.071 & 0.044 \\
+Composition only & 0.523 (0.27--0.77) & 0.445 & 0.991 & 0.500 & 0.473 (0.41--0.53) & 2.642 (1.92--3.39) & 0.065 & 0.058 \\
+State only & 0.758 (0.54--0.93) & 0.019 & 0.149 & 0.621 & 0.232 (0.18--0.28) & 0.655 (0.55--0.76) & 0.438 & 0.331 \\
+Cell-level XGBoost & 0.689 (0.44--0.89) & 0.065 & 0.452 & 0.580 & 0.247 (0.22--0.28) & 0.685 (0.62--0.75) & 0.427 & 0.380 \\
+Pseudobulk logistic & 0.682 (0.44--0.89) & 0.079 & 0.452 & 0.500 & 0.392 (0.35--0.43) & 1.126 (0.97--1.27) & 0.150 & 0.116 \\
+Composition + pseudobulk & 0.689 (0.45--0.89) & 0.070 & 0.452 & 0.500 & 0.477 (0.44--0.51) & 1.935 (1.60--2.24) & 0.050 & 0.039 \\
+Deep Sets & 0.644 (0.39--0.88) & 0.132 & 0.529 & 0.500 & 0.502 (0.47--0.52) & 4.180 (3.28--5.05) & 0.021 & 0.005 \\
+Constant 0.5 & 0.500 (0.50--0.50) & n/a & n/a & 0.500 & 0.250 (0.25--0.25) & 0.693 (0.69--0.69) & 0.500 & 0.500 \\
+Constant 4/7 & 0.500 (0.50--0.50) & n/a & n/a & 0.500 & 0.252 (0.25--0.25) & 0.697 (0.70--0.70) & 0.571 & 0.571 \\
+\bottomrule
+\end{tabular}
+\end{table}

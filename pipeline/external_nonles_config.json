@@ -1,0 +1,251 @@
+{
+ "disabled_population_policy": {
+  "populations": [
+   "Mast_cell"
+  ],
+  "rule": "population with <3 detectable frozen markers in the test cohort is removed from the type axis of both cohorts for every model"
+ },
+ "rehearsal": false,
+ "created": "2026-11-22T21:03:05",
+ "test_donors": [
+  "GSE316832_nonles:AA_Patient_328",
+  "GSE316832_nonles:AA_Patient_420",
+  "GSE316832_nonles:AA_Patient_432",
+  "GSE316832_nonles:AA_Patient_436",
+  "GSE316832_nonles:AA_Patient_564",
+  "GSE316832_nonles:AA_Patient_591",
+  "GSE316832_nonles:AA_Patient_722",
+  "GSE316832_nonles:CTRL_423",
+  "GSE316832_nonles:CTRL_456",
+  "GSE316832_nonles:CTRL_465",
+  "GSE316832_nonles:CTRL_492",
+  "GSE316832_nonles:CTRL_586",
+  "GSE316832_nonles:CTRL_604",
+  "GSE316832_nonles:CTRL_618",
+  "GSE316832_nonles:CTRL_637",
+  "GSE316832_nonles:CTRL_672",
+  "GSE316832_nonles:CTRL_674",
+  "GSE316832_nonles:CTRL_679"
+ ],
+ "n_train_biopsies": 7,
+ "n_test_biopsies": 18,
+ "threshold": 0.5,
+ "models": [
+  "CACE primary",
+  "A3 no reliability weighting",
+  "A1 composition only (interpretation)",
+  "A2 state only (interpretation)",
+  "B4 cell-type pseudobulk + LR",
+  "F2 concatenation + nested C",
+  "B1 cell-level XGBoost",
+  "B6 Deep Sets (mean of 5 seeds)"
+ ],
+ "cace_primary": {
+  "lam_c": 1.0,
+  "lam_s": 10.0,
+  "kappa": 50.0
+ },
+ "module_hash": "c19d16536ed1",
+ "timing_s": {
+  "CACE_family_s": 1.8,
+  "B4_F2_s": 0.7,
+  "cell_level_s": 231.8
+ },
+ "total_s": 309.7,
+ "env": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "module_hash": "c19d16536ed1",
+  "primary": {
+   "lam_c": 1.0,
+   "lam_s": 10.0,
+   "kappa": 50.0
+  }
+ },
+ "extra": {
+  "module_genes_present": {
+   "IFNG_response": {
+    "dev": 15,
+    "test": 15,
+    "listed": 15
+   },
+   "IFNA_response": {
+    "dev": 16,
+    "test": 16,
+    "listed": 16
+   },
+   "MHC_I": {
+    "dev": 13,
+    "test": 13,
+    "listed": 13
+   },
+   "MHC_II": {
+    "dev": 10,
+    "test": 10,
+    "listed": 10
+   },
+   "Cytotoxic": {
+    "dev": 11,
+    "test": 11,
+    "listed": 11
+   },
+   "T_activation": {
+    "dev": 12,
+    "test": 12,
+    "listed": 12
+   },
+   "JAK_STAT": {
+    "dev": 13,
+    "test": 13,
+    "listed": 13
+   }
+  },
+  "F2_selected": {
+   "C": 10,
+   "inner_logloss": [
+    0.4706,
+    0.381,
+    0.3193,
+    0.2752
+   ]
+  },
+  "B6_per_seed": {
+   "GSE316832_nonles:AA_Patient_328": [
+    2.967819227706059e-06,
+    4.350900780991651e-06,
+    2.5447854568483308e-05,
+    1.4632584679930005e-05,
+    9.910896551446058e-06
+   ],
+   "GSE316832_nonles:AA_Patient_420": [
+    5.963772764516762e-07,
+    1.1789866221079137e-06,
+    6.680497222077975e-07,
+    1.9423789581196615e-06,
+    2.2376723052275338e-07
+   ],
+   "GSE316832_nonles:AA_Patient_432": [
+    0.057288434356451035,
+    0.01649627275764942,
+    0.04776693508028984,
+    0.013356316834688187,
+    0.049771394580602646
+   ],
+   "GSE316832_nonles:AA_Patient_436": [
+    8.412514063138588e-08,
+    1.5281051446436322e-07,
+    3.3870236393340747e-07,
+    4.0953486291073204e-07,
+    8.916963167848735e-08
+   ],
+   "GSE316832_nonles:AA_Patient_564": [
+    5.149995629949444e-08,
+    1.1526309151577152e-07,
+    1.3833140144470235e-07,
+    2.382375896559097e-07,
+    2.7078799647028973e-08
+   ],
+   "GSE316832_nonles:AA_Patient_591": [
+    4.625103247235529e-05,
+    4.8499921831535175e-05,
+    7.279572309926152e-05,
+    7.863590872148052e-05,
+    3.960896356147714e-05
+   ],
+   "GSE316832_nonles:AA_Patient_722": [
+    9.677986554379459e-07,
+    1.8934559875560808e-06,
+    6.832161034253659e-06,
+    7.1180134000314865e-06,
+    2.369798039580928e-06
+   ],
+   "GSE316832_nonles:CTRL_423": [
+    3.621065479819663e-05,
+    7.364673365373164e-05,
+    0.00021883902081754059,
+    0.00024489060160703957,
+    8.551659993827343e-05
+   ],
+   "GSE316832_nonles:CTRL_456": [
+    0.0001565800776006654,
+    0.0001302856398979202,
+    0.00015830589109100401,
+    0.00018761878891382366,
+    0.00010896733874687925
+   ],
+   "GSE316832_nonles:CTRL_465": [
+    6.698469860566547e-06,
+    1.135549337050179e-05,
+    1.752433854562696e-05,
+    2.2647804144071415e-05,
+    6.404864052456105e-06
+   ],
+   "GSE316832_nonles:CTRL_492": [
+    8.404446560916767e-08,
+    1.1179451320231237e-07,
+    2.0630294272905303e-07,
+    1.9680685170442302e-07,
+    5.726887408741277e-08
+   ],
+   "GSE316832_nonles:CTRL_586": [
+    0.020016582682728767,
+    0.02579975686967373,
+    0.03377363085746765,
+    0.03595947101712227,
+    0.020940886810421944
+   ],
+   "GSE316832_nonles:CTRL_604": [
+    3.8069909351179376e-05,
+    3.8064394175307825e-05,
+    0.000154411667608656,
+    4.4134067138656974e-05,
+    2.543601658544503e-05
+   ],
+   "GSE316832_nonles:CTRL_618": [
+    5.0689748604781926e-05,
+    3.416635445319116e-05,
+    4.273658851161599e-05,
+    3.546735388226807e-05,
+    2.82976652670186e-05
+   ],
+   "GSE316832_nonles:CTRL_637": [
+    5.986354153719731e-06,
+    7.223392458399758e-06,
+    3.0353079637279734e-05,
+    1.9889337636413984e-05,
+    1.022935157379834e-05
+   ],
+   "GSE316832_nonles:CTRL_672": [
+    0.00018555823771748692,
+    9.106374636758119e-05,
+    0.00010975122131640092,
+    7.3694929596968e-05,
+    8.101413550321013e-05
+   ],
+   "GSE316832_nonles:CTRL_674": [
+    0.00024730077711865306,
+    0.00024354869674425572,
+    0.0007641026750206947,
+    0.00046380102867260575,
+    0.00046525252400897443
+   ],
+   "GSE316832_nonles:CTRL_679": [
+    0.05495905503630638,
+    0.010901452973484993,
+    0.037541262805461884,
+    0.008606640622019768,
+    0.03574594110250473
+   ]
+  }
+ },
+ "frozen_protocol_sha256": "84c583944e609a9f26dc1fcc3bf2b7f1e3aef3e18dd999a69ecc8516970037d0",
+ "code_sha256": {
+  "cace_lib.py": "37dd438bb2dca82388e3efb186cfa57c0550f79b7f839707974f3aace1ebdab1",
+  "external_lib.py": "d160cf1bd6b6a8dd9e332b13d005468e75f324627d1f7806ddfcecacb0d6b78c",
+  "external_data.py": "33e766172aae5387021d8b43531abd6cbc0dbe094792345aec7ec21d13cf2449",
+  "phase81_external_eval.py": "5a6d6c2656ac7618b40ea61e51a9d44d09446dcd46ad0fbe87d557e4fdd30c3e"
+ }
+}

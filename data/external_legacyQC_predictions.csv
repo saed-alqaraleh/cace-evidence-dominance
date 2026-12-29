@@ -1,0 +1,185 @@
+model,donor,true,p_AA,pred
+CACE primary,GSE316832_legacyQC:AA_Patient_328,1,0.008067392580926612,0
+CACE primary,GSE316832_legacyQC:AA_Patient_350,1,0.3311914771107848,0
+CACE primary,GSE316832_legacyQC:AA_Patient_402,1,0.013915894927239011,0
+CACE primary,GSE316832_legacyQC:AA_Patient_407,1,0.0055609989212429805,0
+CACE primary,GSE316832_legacyQC:AA_Patient_420,1,0.0012887637132070874,0
+CACE primary,GSE316832_legacyQC:AA_Patient_432,1,0.00019564746501930788,0
+CACE primary,GSE316832_legacyQC:AA_Patient_435,1,0.0051199910955929675,0
+CACE primary,GSE316832_legacyQC:AA_Patient_444,1,0.07937067459986441,0
+CACE primary,GSE316832_legacyQC:AA_Patient_564,1,0.3824037423671289,0
+CACE primary,GSE316832_legacyQC:AA_Patient_573,1,0.012871600573985566,0
+CACE primary,GSE316832_legacyQC:AA_Patient_591,1,0.0009430020822574517,0
+CACE primary,GSE316832_legacyQC:AA_Patient_722,1,0.011990158404755378,0
+CACE primary,GSE316832_legacyQC:CTRL_423,0,0.02545500194190661,0
+CACE primary,GSE316832_legacyQC:CTRL_456,0,0.09815486833605791,0
+CACE primary,GSE316832_legacyQC:CTRL_465,0,0.02086829885061615,0
+CACE primary,GSE316832_legacyQC:CTRL_492,0,0.0030027443522213835,0
+CACE primary,GSE316832_legacyQC:CTRL_586,0,0.01692760364353497,0
+CACE primary,GSE316832_legacyQC:CTRL_604,0,0.004728072217324961,0
+CACE primary,GSE316832_legacyQC:CTRL_618,0,0.00020369872237726593,0
+CACE primary,GSE316832_legacyQC:CTRL_637,0,0.0018323538336246041,0
+CACE primary,GSE316832_legacyQC:CTRL_672,0,0.03310950563629176,0
+CACE primary,GSE316832_legacyQC:CTRL_674,0,0.40115920722349657,0
+CACE primary,GSE316832_legacyQC:CTRL_679,0,0.0005383442555218955,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_328,1,0.00933259021355468,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_350,1,0.32523776180838987,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_402,1,0.02108153668378209,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_407,1,0.008348785305446405,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_420,1,0.0016368925752009063,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_432,1,0.00028047895704865877,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_435,1,0.006681665377434653,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_444,1,0.059125085992948787,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_564,1,0.39771950920830124,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_573,1,0.011437341956088688,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_591,1,0.001157788977821321,0
+A3 no reliability weighting,GSE316832_legacyQC:AA_Patient_722,1,0.014847732043827569,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_423,0,0.02265996765507169,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_456,0,0.11450624238415641,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_465,0,0.015618569250073764,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_492,0,0.0027798411672202003,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_586,0,0.019161357909957707,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_604,0,0.00584711316693447,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_618,0,0.00025483915098706164,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_637,0,0.002376906064770245,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_672,0,0.03659999236383049,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_674,0,0.37093597965849506,0
+A3 no reliability weighting,GSE316832_legacyQC:CTRL_679,0,0.0009042629098350754,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_328,1,0.005894508478207952,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_350,1,0.289573466065695,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_402,1,0.005581133057474003,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_407,1,0.002942652326280798,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_420,1,0.0006766101207232722,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_432,1,5.557581099951421e-05,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_435,1,0.003097994686141704,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_444,1,0.0959909228462512,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_564,1,0.3464271522322495,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_573,1,0.014559470561206662,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_591,1,0.000506360387963607,0
+A1 composition only (interpretation),GSE316832_legacyQC:AA_Patient_722,1,0.011267988926523934,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_423,0,0.025995993218702593,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_456,0,0.13501325078571277,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_465,0,0.01962927306260195,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_492,0,0.0015368781616449812,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_586,0,0.011961734801277284,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_604,0,0.0017918828494557508,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_618,0,0.0001284103440645375,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_637,0,0.0012702469429268961,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_672,0,0.048062232277042094,0
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_674,0,0.5131558904908945,1
+A1 composition only (interpretation),GSE316832_legacyQC:CTRL_679,0,0.0003997301664046776,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_328,1,0.42860039298554264,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_350,1,0.6381726684182921,1
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_402,1,0.6933515516134428,1
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_407,1,0.452976059590411,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_420,1,0.2811333890512857,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_432,1,0.5126884209645377,1
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_435,1,0.46715996633847784,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_444,1,0.2897973709812334,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_564,1,0.541337254431214,1
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_573,1,0.2631823232091918,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_591,1,0.31925480450161103,0
+A2 state only (interpretation),GSE316832_legacyQC:AA_Patient_722,1,0.3735118835534446,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_423,0,0.25219828051877446,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_456,0,0.22645593349040338,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_465,0,0.2899736175312201,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_492,0,0.43175462754826677,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_586,0,0.3359533694094894,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_604,0,0.6061112962105915,1
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_618,0,0.25514290755518143,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_637,0,0.2534931337538151,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_672,0,0.17181276003827928,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_674,0,0.390801677584008,0
+A2 state only (interpretation),GSE316832_legacyQC:CTRL_679,0,0.29178268529515505,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_328,1,0.16003789007663727,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_350,1,0.22897666692733765,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_402,1,0.15319857001304626,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_407,1,0.10346568375825882,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_420,1,0.07859643548727036,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_432,1,0.22729681432247162,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_435,1,0.08559765666723251,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_444,1,0.0713002011179924,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_564,1,0.08146179467439651,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_573,1,0.08279889822006226,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_591,1,0.1474766731262207,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:AA_Patient_722,1,0.3789696991443634,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_423,0,0.052531782537698746,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_456,0,0.19179314374923706,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_465,0,0.03261255845427513,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_492,0,0.06447683274745941,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_586,0,0.04331145063042641,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_604,0,0.3823837339878082,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_618,0,0.0659075528383255,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_637,0,0.07905201613903046,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_672,0,0.08505810797214508,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_674,0,0.10988596081733704,0
+B4 cell-type pseudobulk + LR,GSE316832_legacyQC:CTRL_679,0,0.1573166847229004,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_328,1,0.03663458165754938,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_350,1,0.09046859358344292,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_402,1,0.03433703833940715,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_407,1,0.01552806702052258,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_420,1,0.00910759974717828,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_432,1,0.08708924975719082,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_435,1,0.010231091419728207,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_444,1,0.007065568514345121,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_564,1,0.009801775469299976,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_573,1,0.009028975291642274,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_591,1,0.03204753748816354,0
+F2 concatenation + nested C,GSE316832_legacyQC:AA_Patient_722,1,0.2639026446476251,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_423,0,0.0037826367959524734,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_456,0,0.05307935667633128,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_465,0,0.0014965556250365129,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_492,0,0.005499750515169115,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_586,0,0.0026461734825191712,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_604,0,0.28347677063087223,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_618,0,0.005897473443586854,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_637,0,0.008207863608255206,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_672,0,0.009456684647900374,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_674,0,0.01695225221730744,0
+F2 concatenation + nested C,GSE316832_legacyQC:CTRL_679,0,0.03595268380489974,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_328,1,0.5712978839874268,1
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_350,1,0.5102630853652954,1
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_402,1,0.3965161144733429,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_407,1,0.3732900321483612,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_420,1,0.5346025228500366,1
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_432,1,0.32978224754333496,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_435,1,0.39903461933135986,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_444,1,0.35741543769836426,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_564,1,0.42502516508102417,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_573,1,0.3962484896183014,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_591,1,0.4826447069644928,0
+B1 cell-level XGBoost,GSE316832_legacyQC:AA_Patient_722,1,0.3447284400463104,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_423,0,0.5057232975959778,1
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_456,0,0.3539963662624359,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_465,0,0.29830852150917053,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_492,0,0.23966655135154724,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_586,0,0.45188891887664795,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_604,0,0.32876232266426086,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_618,0,0.39246147871017456,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_637,0,0.31949707865715027,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_672,0,0.31924405694007874,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_674,0,0.41178542375564575,0
+B1 cell-level XGBoost,GSE316832_legacyQC:CTRL_679,0,0.36504828929901123,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_328,1,0.00013692319262190722,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_350,1,0.23904443979263307,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_402,1,0.0008756221912335604,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_407,1,0.00876879896968603,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_420,1,0.00017239011212950573,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_432,1,3.0224656939026316e-06,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_435,1,0.00017267558214371093,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_444,1,0.0002697209711186588,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_564,1,9.195586753776296e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_573,1,1.784634298473975e-06,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_591,1,0.0028039417113177477,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:AA_Patient_722,1,0.0006613699573790654,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_423,0,0.00013182072216295638,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_456,0,0.0001483515472500585,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_465,0,1.2926193994644563e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_492,0,1.3124352946647377e-07,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_586,0,0.008892037812620402,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_604,0,6.002321097184904e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_618,0,1.2196260831842664e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_637,0,8.71736501721898e-06,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_672,0,1.7969291548070032e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_674,0,7.645678197150118e-05,0
+B6 Deep Sets (mean of 5 seeds),GSE316832_legacyQC:CTRL_679,0,0.00504976836964488,0

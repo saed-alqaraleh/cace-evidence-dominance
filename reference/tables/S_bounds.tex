@@ -1,0 +1,19 @@
+\begin{table}[H]\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\caption{Rank influence of each evidence term. Order kept, donor pairs whose order is unchanged when the term is added. Attainable range and central 95\% refer to the change in AUROC over all allocations of the affected labels with the observed class counts; Actual, change for the true diagnoses. Development scores exclude fold-specific intercepts.}\label{tab:S_bounds}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Scores & Term added & Order kept & Attainable range & Central 95\% & Actual & Allocations\\
+\midrule
+CACE, external & State to composition & 245/253 & $-$0.061 to $+$0.061 & $-$0.038 to $+$0.038 & $+$0.030 & 1,352,078 \\
+ & Composition to state & 136/253 & $-$0.606 to $+$0.606 & $-$0.311 to $+$0.311 & $-$0.189 & 1,352,078 \\
+\quad rescaled to ratio 2.3 & State to composition & 220/253 & $-$0.189 to $+$0.189 & $-$0.114 to $+$0.114 & $+$0.038 & 1,352,078 \\
+ & Composition to state & 161/253 & $-$0.508 to $+$0.508 & $-$0.258 to $+$0.258 & $-$0.182 & 1,352,078 \\
+\quad rescaled to ratio 1 & State to composition & 187/253 & $-$0.379 to $+$0.371 & $-$0.189 to $+$0.189 & $+$0.167 & 1,352,078 \\
+ & Composition to state & 194/253 & $-$0.333 to $+$0.333 & $-$0.182 to $+$0.182 & $-$0.053 & 1,352,078 \\
+CACE, hard gate, external & State to composition & 241/253 & $-$0.076 to $+$0.076 & $-$0.053 to $+$0.053 & $+$0.038 & 1,352,078 \\
+ & Composition to state & 129/253 & $-$0.652 to $+$0.644 & $-$0.326 to $+$0.326 & $-$0.174 & 1,352,078 \\
+CACE, development & State to composition & 20/21 & $-$0.083 to $+$0.083 & $-$0.083 to $+$0.083 & $+$0.000 & 35 \\
+ & Composition to state & 18/21 & $-$0.250 to $+$0.250 & $-$0.250 to $+$0.250 & $+$0.083 & 35 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite this repository and the accompanying article."
+title: "Evidence dominance in single-cell classification of alopecia areata: data and code"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/saed-alqaraleh/cace-evidence-dominance"
+abstract: "Donor-level scores and code that reproduce the statistics, tables and figures of the article 'Decomposing Composition and Cell-State Evidence Under Cross-Cohort Shift in Alopecia Areata Single-Cell Classification'."
+authors:
+  - given-names: Abdulrahman Basil
+    family-names: Jiean
+    affiliation: "Department of Computer Information Systems, Mutah University, Karak, Jordan"
+  - given-names: Saed
+    family-names: Alqaraleh
+    affiliation: "Department of Data Science and Artificial Intelligence, Mutah University, Karak, Jordan"
+    orcid: "https://orcid.org/0000-0002-7146-3905"
+keywords:
+  - single-cell RNA sequencing
+  - alopecia areata
+  - cross-cohort shift
+  - cell composition
+  - external validation
+  - rank bounds

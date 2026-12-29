@@ -1,0 +1,438 @@
+{
+ "reversed_transfer": {
+  "CACE": {
+   "AUROC": 0.5,
+   "Brier": 0.2528633575356301,
+   "log_loss": 0.6696715219498106,
+   "sens": 0.5,
+   "spec": 0.0,
+   "exact_p": 0.5714285714285714,
+   "allocations": 35,
+   "types_comp": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "audit": {
+    "pairs": 12,
+    "correct": 6,
+    "comp_correct": 6,
+    "state_correct": 9,
+    "conflicts": 3,
+    "composition_controls": 3,
+    "lost_by_composition": 3,
+    "gained_by_composition": 0
+   },
+   "bound_adding_state": [
+    -0.08333333333333333,
+    0.08333333333333333
+   ],
+   "bound_adding_composition": [
+    -0.25,
+    0.25
+   ],
+   "sd_ratio_C_S": 0.7092422635334193
+  },
+  "Hard gate": {
+   "AUROC": 0.5,
+   "Brier": 0.28727781167751015,
+   "log_loss": 0.7817794372041639,
+   "sens": 0.5,
+   "spec": 0.3333333333333333,
+   "exact_p": 0.5714285714285714,
+   "allocations": 35,
+   "types_comp": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "audit": {
+    "pairs": 12,
+    "correct": 6,
+    "comp_correct": 6,
+    "state_correct": 9,
+    "conflicts": 3,
+    "composition_controls": 3,
+    "lost_by_composition": 3,
+    "gained_by_composition": 0
+   },
+   "bound_adding_state": [
+    -0.08333333333333333,
+    0.08333333333333333
+   ],
+   "bound_adding_composition": [
+    -0.4166666666666667,
+    0.4166666666666667
+   ],
+   "sd_ratio_C_S": 0.9313334582024145
+  },
+  "Composition only": {
+   "AUROC": 0.5,
+   "Brier": 0.30514133717886327,
+   "log_loss": 0.8078554380858505,
+   "sens": 0.75,
+   "spec": 0.0,
+   "exact_p": 0.5714285714285714,
+   "allocations": 35,
+   "types_comp": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ]
+  },
+  "State only": {
+   "AUROC": 0.75,
+   "Brier": 0.18787669934754156,
+   "log_loss": 0.5616553238153397,
+   "sens": 0.75,
+   "spec": 1.0,
+   "exact_p": 0.2,
+   "allocations": 35,
+   "types_comp": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ]
+  }
+ },
+ "reversed_transfer_called_only": {
+  "CACE": {
+   "AUROC": 0.8333333333333334,
+   "Brier": 0.25308488894836995,
+   "log_loss": 0.7290673697197451,
+   "sens": 0.5,
+   "spec": 1.0,
+   "exact_p": 0.11428571428571428,
+   "allocations": 35,
+   "types_comp": [
+    "Dendritic_Langerhans",
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "audit": {
+    "pairs": 12,
+    "correct": 10,
+    "comp_correct": 9,
+    "state_correct": 8,
+    "conflicts": 3,
+    "composition_controls": 2,
+    "lost_by_composition": 0,
+    "gained_by_composition": 2
+   },
+   "bound_adding_state": [
+    -0.25,
+    0.25
+   ],
+   "bound_adding_composition": [
+    -0.25,
+    0.25
+   ],
+   "sd_ratio_C_S": 1.1249566693803654
+  },
+  "Hard gate": {
+   "AUROC": 0.75,
+   "Brier": 0.255064009029277,
+   "log_loss": 0.7258577264162253,
+   "sens": 0.5,
+   "spec": 1.0,
+   "exact_p": 0.2,
+   "allocations": 35,
+   "types_comp": [
+    "Dendritic_Langerhans",
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "audit": {
+    "pairs": 12,
+    "correct": 9,
+    "comp_correct": 8,
+    "state_correct": 9,
+    "conflicts": 5,
+    "composition_controls": 2,
+    "lost_by_composition": 1,
+    "gained_by_composition": 1
+   },
+   "bound_adding_state": [
+    -0.25,
+    0.25
+   ],
+   "bound_adding_composition": [
+    -0.25,
+    0.25
+   ],
+   "sd_ratio_C_S": 1.5068594492875427
+  },
+  "Composition only": {
+   "AUROC": 0.75,
+   "Brier": 0.22216958301010084,
+   "log_loss": 0.624395861247144,
+   "sens": 0.25,
+   "spec": 1.0,
+   "exact_p": 0.2,
+   "allocations": 35,
+   "types_comp": [
+    "Dendritic_Langerhans",
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ]
+  },
+  "State only": {
+   "AUROC": 0.5833333333333334,
+   "Brier": 0.4209769825261453,
+   "log_loss": 1.2401485489977748,
+   "sens": 0.0,
+   "spec": 1.0,
+   "exact_p": 0.42857142857142855,
+   "allocations": 35,
+   "types_comp": [
+    "Dendritic_Langerhans",
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Melanocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ],
+   "types_state": [
+    "Endothelial",
+    "Fibroblast",
+    "Keratinocyte",
+    "Smooth_muscle_Pericyte",
+    "T_cell"
+   ]
+  }
+ },
+ "within_GSE316832": {
+  "CACE": {
+   "correct": 63,
+   "pairs": 132,
+   "AUROC": 0.4772727272727273,
+   "CI95": [
+    0.24242424242424243,
+    0.7045454545454546
+   ],
+   "audit": {
+    "pairs": 132,
+    "correct": 63,
+    "comp_correct": 49,
+    "state_correct": 99,
+    "conflicts": 70,
+    "composition_controls": 40,
+    "lost_by_composition": 38,
+    "gained_by_composition": 2
+   },
+   "perm_p": 0.5568862275449101,
+   "perm_mean": 0.4960151515151515,
+   "nperm": 500
+  },
+  "Composition only": {
+   "correct": 53,
+   "pairs": 132,
+   "AUROC": 0.4015151515151515,
+   "CI95": [
+    0.18181818181818182,
+    0.6363636363636364
+   ],
+   "perm_p": 0.7105788423153693,
+   "perm_mean": 0.4897727272727273,
+   "nperm": 500
+  },
+  "State only": {
+   "correct": 96,
+   "pairs": 132,
+   "AUROC": 0.7272727272727273,
+   "CI95": [
+    0.5,
+    0.9090909090909091
+   ],
+   "perm_p": 0.07984031936127745,
+   "perm_mean": 0.5022272727272727,
+   "nperm": 500
+  },
+  "State minus composition": {
+   "diff": 0.3257575757575758,
+   "CI95": [
+    0.0,
+    0.6212121212121212
+   ]
+  }
+ },
+ "within_GSE316832_called_only": {
+  "CACE": {
+   "correct": 33,
+   "pairs": 60,
+   "AUROC": 0.55,
+   "CI95": [
+    0.23333333333333334,
+    0.8666666666666667
+   ],
+   "audit": {
+    "pairs": 60,
+    "correct": 33,
+    "comp_correct": 31,
+    "state_correct": 54,
+    "conflicts": 33,
+    "composition_controls": 27,
+    "lost_by_composition": 24,
+    "gained_by_composition": 3
+   }
+  },
+  "Composition only": {
+   "correct": 32,
+   "pairs": 60,
+   "AUROC": 0.5333333333333333,
+   "CI95": [
+    0.21666666666666667,
+    0.85
+   ]
+  },
+  "State only": {
+   "correct": 53,
+   "pairs": 60,
+   "AUROC": 0.8833333333333333,
+   "CI95": [
+    0.6833333333333333,
+    1.0
+   ]
+  },
+  "State minus composition": {
+   "diff": 0.35,
+   "CI95": [
+    -0.06666666666666665,
+    0.7333333333333333
+   ]
+  }
+ },
+ "within_GSE212447": {
+  "CACE": {
+   "correct": 12,
+   "pairs": 12,
+   "AUROC": 1.0,
+   "CI95": [
+    1.0,
+    1.0
+   ],
+   "audit": {
+    "pairs": 12,
+    "correct": 12,
+    "comp_correct": 12,
+    "state_correct": 9,
+    "conflicts": 3,
+    "composition_controls": 3,
+    "lost_by_composition": 0,
+    "gained_by_composition": 3
+   }
+  },
+  "Composition only": {
+   "correct": 12,
+   "pairs": 12,
+   "AUROC": 1.0,
+   "CI95": [
+    1.0,
+    1.0
+   ]
+  },
+  "State only": {
+   "correct": 11,
+   "pairs": 12,
+   "AUROC": 0.9166666666666666,
+   "CI95": [
+    0.6666666666666666,
+    1.0
+   ]
+  },
+  "State minus composition": {
+   "diff": -0.08333333333333337,
+   "CI95": [
+    -0.33333333333333337,
+    0.0
+   ]
+  }
+ },
+ "development_LODO_10_types": {
+  "AUROC": 0.9166666666666666,
+  "Brier": 0.11682567759731084,
+  "p": {
+   "GSE212447:AA2": 0.901,
+   "GSE212447:AA4": 0.631,
+   "GSE212447:AA7": 0.238,
+   "GSE212447:AA8": 0.987,
+   "GSE212447:C_PB1": 0.252,
+   "GSE212447:C_PB2": 0.037,
+   "GSE212447:C_PB3": 0.161
+  }
+ }
+}

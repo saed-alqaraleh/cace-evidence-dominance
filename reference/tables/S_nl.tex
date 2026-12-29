@@ -1,0 +1,17 @@
+\begin{table}[H]\centering\scriptsize\setlength{\tabcolsep}{2.8pt}
+\caption{Non-lesional tissue (seven AA versus 11 healthy) and paired biopsies (six patients). Mean predicted probabilities are for paired biopsies; Higher, patients scoring higher in lesional tissue; Holm $p$, Holm-adjusted Wilcoxon test.}\label{tab:S_nl}
+\begin{tabular}{@{}lcrrcrrr@{}}
+\toprule
+Model & Non-lesional AUROC (95\% CI) & Lesional & Non-les. & Difference (95\% CI) & Higher & Sign $p$ & Holm $p$\\
+\midrule
+CACE & 0.286 (0.08--0.56) & 0.068 & 0.005 & $+$0.063 ($-$0.001 to $+$0.186) & 4/6 & 0.688 & 1.000 \\
+CACE, hard gate & 0.286 (0.08--0.55) & 0.071 & 0.005 & $+$0.066 ($-$0.001 to $+$0.194) & 4/6 & 0.688 & 1.000 \\
+Composition only & 0.325 (0.10--0.60) & 0.061 & 0.004 & $+$0.057 ($-$0.001 to $+$0.169) & 4/6 & 0.688 & 1.000 \\
+State only & 0.597 (0.32--0.87) & 0.409 & 0.324 & $+$0.085 ($+$0.028 to $+$0.138) & 5/6 & 0.219 & 0.750 \\
+Cell-level XGBoost & 0.545 (0.23--0.84) & 0.448 & 0.415 & $+$0.033 ($-$0.060 to $+$0.103) & 5/6 & 0.219 & 1.000 \\
+Pseudobulk logistic & 0.493 (0.21--0.77) & 0.179 & 0.106 & $+$0.073 ($-$0.011 to $+$0.172) & 5/6 & 0.219 & 1.000 \\
+Composition + pseudobulk & 0.493 (0.21--0.77) & 0.073 & 0.023 & $+$0.051 ($-$0.002 to $+$0.137) & 5/6 & 0.219 & 1.000 \\
+Deep Sets & 0.247 (0.00--0.56) & 0.001 & 0.006 & $-$0.006 ($-$0.018 to $+$0.001) & 5/6 & 0.219 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

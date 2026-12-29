@@ -1,0 +1,9 @@
+model,mean_P_lesional,mean_P_nonlesional,mean_paired_diff,ci_lo,ci_hi,n_lesional_higher,exact_sign_p,wilcoxon_exact_p,p_holm_wilcoxon
+A1 composition only (interpretation),0.0608,0.0036,0.0572,-0.001,0.1688,4,0.6875,0.3125,1.0
+A2 state only (interpretation),0.4094,0.324,0.0854,0.0278,0.1384,5,0.2188,0.0938,0.75
+A3 no reliability weighting,0.0708,0.0045,0.0664,-0.0008,0.1943,4,0.6875,0.3125,1.0
+B1 cell-level XGBoost,0.448,0.4149,0.0331,-0.0601,0.1028,5,0.2188,0.4375,1.0
+B4 cell-type pseudobulk + LR,0.179,0.1059,0.0731,-0.011,0.1721,5,0.2188,0.1562,1.0
+B6 Deep Sets (mean of 5 seeds),0.0006,0.0062,-0.0055,-0.0183,0.0014,5,0.2188,0.4375,1.0
+CACE primary,0.0675,0.0045,0.063,-0.001,0.1857,4,0.6875,0.3125,1.0
+F2 concatenation + nested C,0.0731,0.0226,0.0505,-0.0021,0.1366,5,0.2188,0.1562,1.0

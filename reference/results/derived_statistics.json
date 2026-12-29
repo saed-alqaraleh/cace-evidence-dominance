@@ -1,0 +1,253 @@
+{
+ "max_metric_discrepancy": 4.848484848485324e-05,
+ "pairs_dev": {
+  "n": 12,
+  "state": 11,
+  "comp": 12,
+  "full": 11,
+  "both_right": 11,
+  "both_wrong": 0,
+  "conflict": 1,
+  "conflict_follow_comp": 1,
+  "lost": 1,
+  "gained": 1,
+  "median_abs_ratio": 2.6647759108938676,
+  "sum_without_fold_intercept": 12
+ },
+ "pairs_ext": {
+  "n": 132,
+  "state": 98,
+  "comp": 69,
+  "full": 73,
+  "both_right": 50,
+  "both_wrong": 15,
+  "conflict": 67,
+  "conflict_follow_comp": 63,
+  "lost": 44,
+  "gained": 19,
+  "median_abs_ratio": 6.574137766107892
+ },
+ "pairs_ext_A3": {
+  "n": 132,
+  "state": 97,
+  "comp": 69,
+  "full": 74,
+  "both_right": 46,
+  "both_wrong": 12,
+  "conflict": 74,
+  "conflict_follow_comp": 67,
+  "lost": 45,
+  "gained": 22,
+  "median_abs_ratio": 4.84347982242044
+ },
+ "dispersion": {
+  "dev": {
+   "mean_comp": -0.5358428571428572,
+   "sd_comp": 2.174093576533404,
+   "mean_state": -0.05572857142857142,
+   "sd_state": 0.9417227205398373,
+   "sd_ratio": 2.3086345153561942
+  },
+  "ext": {
+   "mean_comp": -4.730308727966956,
+   "sd_comp": 2.1884711474183964,
+   "mean_state": -0.37631284947629123,
+   "sd_state": 0.27883291605063454,
+   "sd_ratio": 7.848682926017895
+  }
+ },
+ "ext_state_comp_spearman": [
+  0.05928853754940712,
+  0.7881470963838242
+ ],
+ "state_term_minus_full": {
+  "est": 0.18939393939393945,
+  "ci": [
+   -0.15909090909090906,
+   0.5151515151515151
+  ],
+  "state": 0.7424242424242424,
+  "state_ci": [
+   0.5151515151515151,
+   0.9242424242424242
+  ]
+ },
+ "threshold": {
+  "n_nonneg_without_comp_AA": 9,
+  "n_nonneg_without_comp_HC": 4,
+  "comp_range": [
+   -8.844739869670192,
+   -0.7492686151941539
+  ],
+  "state_range": [
+   -0.7119067944852806,
+   0.2189518027704041
+  ],
+  "max_logit": -0.479357971505662,
+  "intercept": 0.4514419180392357
+ },
+ "jackknife_range": {
+  "A1": [
+   0.48333333333333334,
+   0.575
+  ],
+  "A2": [
+   0.7333333333333333,
+   0.8166666666666667
+  ],
+  "A3": [
+   0.5206611570247934,
+   0.6115702479338843
+  ],
+  "B1": [
+   0.6583333333333333,
+   0.7333333333333333
+  ],
+  "B4": [
+   0.65,
+   0.75
+  ],
+  "B6": [
+   0.6083333333333333,
+   0.7
+  ],
+  "CACE": [
+   0.512396694214876,
+   0.6033057851239669
+  ],
+  "F2": [
+   0.6583333333333333,
+   0.7583333333333333
+  ]
+ },
+ "module_agreement": {
+  "n": 42,
+  "same": 30,
+  "observed": 0.7142857142857143,
+  "positive_dev": 39,
+  "positive_ext": 33,
+  "expected": 0.7448979591836734,
+  "kappa": -0.11999999999999966,
+  "spearman": 0.22567052913054048,
+  "both_ge_0.5": 14
+ },
+ "module_by_type": {
+  "Endothelial": {
+   "n": 7,
+   "same": 4,
+   "observed": 0.5714285714285714,
+   "positive_dev": 5,
+   "positive_ext": 6,
+   "expected": 0.653061224489796,
+   "kappa": -0.23529411764705913,
+   "spearman": 0.0
+  },
+  "Fibroblast": {
+   "n": 7,
+   "same": 6,
+   "observed": 0.8571428571428571,
+   "positive_dev": 7,
+   "positive_ext": 6,
+   "expected": 0.8571428571428571,
+   "kappa": 0.0,
+   "spearman": -0.39285714285714296
+  },
+  "Keratinocyte": {
+   "n": 7,
+   "same": 4,
+   "observed": 0.5714285714285714,
+   "positive_dev": 6,
+   "positive_ext": 5,
+   "expected": 0.653061224489796,
+   "kappa": -0.23529411764705913,
+   "spearman": -0.4642857142857144
+  },
+  "Melanocyte": {
+   "n": 7,
+   "same": 4,
+   "observed": 0.5714285714285714,
+   "positive_dev": 7,
+   "positive_ext": 4,
+   "expected": 0.5714285714285714,
+   "kappa": 0.0,
+   "spearman": 0.8571428571428573
+  },
+  "Smooth_muscle_Pericyte": {
+   "n": 7,
+   "same": 5,
+   "observed": 0.7142857142857143,
+   "positive_dev": 7,
+   "positive_ext": 5,
+   "expected": 0.7142857142857143,
+   "kappa": 0.0,
+   "spearman": 0.1785714285714286
+  },
+  "T_cell": {
+   "n": 7,
+   "same": 7,
+   "observed": 1.0,
+   "positive_dev": 7,
+   "positive_ext": 7,
+   "expected": 1.0,
+   "kappa": NaN,
+   "spearman": 0.3214285714285715
+  }
+ },
+ "module_min_q": [
+  0.3429,
+  0.2
+ ],
+ "composition_agreement": {
+  "n": 10,
+  "same": 3,
+  "observed": 0.3,
+  "positive_dev": 7,
+  "positive_ext": 4,
+  "expected": 0.45999999999999996,
+  "kappa": -0.2962962962962962,
+  "spearman": -0.07878787878787878
+ },
+ "composition_agreement_CLR": {
+  "n": 10,
+  "same": 8,
+  "observed": 0.8,
+  "positive_dev": 5,
+  "positive_ext": 5,
+  "expected": 0.5,
+  "kappa": 0.6000000000000001,
+  "spearman": 0.0303030303030303
+ },
+ "aitchison_vs_comp": [
+  -0.641304347826087,
+  0.0009744185569798833
+ ],
+ "aitchison_vs_state": [
+  0.08794466403162056,
+  0.6898770246642604
+ ],
+ "aitchison_medians": {
+  "dev_0": 1.063,
+  "dev_1": 3.281,
+  "ext_0": 3.921,
+  "ext_1": 3.8395
+ },
+ "planning": {
+  "0.65": {
+   "n_per_group_halfwidth_0_10": 58,
+   "n_per_group_power80": 57
+  },
+  "0.7": {
+   "n_per_group_halfwidth_0_10": 53,
+   "n_per_group_power80": 32
+  },
+  "0.75": {
+   "n_per_group_halfwidth_0_10": 46,
+   "n_per_group_power80": 20
+  },
+  "0.8": {
+   "n_per_group_halfwidth_0_10": 39,
+   "n_per_group_power80": 14
+  },
+  "min_detectable_AUROC_12v11_power80": 0.8172088120501683
+ }
+}

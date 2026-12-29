@@ -1,0 +1,158 @@
+{
+ "cace_lib.py": {
+  "frozen": true,
+  "original_sha256": "37dd438bb2dca82388e3efb186cfa57c0550f79b7f839707974f3aace1ebdab1",
+  "published_sha256": "abec93e4a2da7eafd984191414b713c3b6f111af4eb79df63d034c01f20a47c4",
+  "edited": "comments and docstrings"
+ },
+ "external_data.py": {
+  "frozen": true,
+  "original_sha256": "33e766172aae5387021d8b43531abd6cbc0dbe094792345aec7ec21d13cf2449",
+  "published_sha256": "33e766172aae5387021d8b43531abd6cbc0dbe094792345aec7ec21d13cf2449",
+  "edited": "none"
+ },
+ "external_lib.py": {
+  "frozen": true,
+  "original_sha256": "d160cf1bd6b6a8dd9e332b13d005468e75f324627d1f7806ddfcecacb0d6b78c",
+  "published_sha256": "a8a0d85d969a4ae8728667424f826314d3d8d85b7d2a7f1a60acda1c62af1db6",
+  "edited": "comments and docstrings"
+ },
+ "lodo_utils.py": {
+  "frozen": true,
+  "original_sha256": "6b4f6d408c03a0b9f83ac0e515378c87fcda544cd9b633b8fd48453ca4f0df52",
+  "published_sha256": "bedad9fddc952b916b985cbef9dfcefb30260364a430a847a59f463e9fd81872",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase32_preprocess_each.py": {
+  "frozen": true,
+  "original_sha256": "40b4d701388f454cb5ee6cb2809c8e5ea54545ad58bc836bc64ffecf64345f79",
+  "published_sha256": "7b3544c0e0234a749010d16da88146c242c9dacefa3164213df5f39395f468b5",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase43_lodo_xgboost.py": {
+  "frozen": true,
+  "original_sha256": "234c49b383dd800c1699f3954e3aa286f0b446f9b1539978fed7b832cf140d38",
+  "published_sha256": "de5f5c659a7f216c379a90377d155d67dc923e34b25b2572ad1308ca824a7586",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase54_annotate_celltypes.py": {
+  "frozen": true,
+  "original_sha256": "3213a760cc5ffe301a76f79a85090647fb5664df568e6a0e0827520d9bc1dd8f",
+  "published_sha256": "dd782c4ef4deee4186c5db1e3b1cee67501eedec9378165c0979d9962ed9002f",
+  "edited": "comments and docstrings"
+ },
+ "phase63_baselines_lodo.py": {
+  "frozen": true,
+  "original_sha256": "a94b921c2fea0a9bc6a8b18e227b5072afdd8b3abb4b2e27ce64806262b18405",
+  "published_sha256": "2f07de8998ccc0f0d92ae3d266c051e491c9bcdf453b84286dc68d22fdc75dc7",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase64_fusion_investigation.py": {
+  "frozen": true,
+  "original_sha256": "aa7a91e3019e0d31f6dfd2e667331cdcda209f1cca66717d207973f966911a71",
+  "published_sha256": "1b665e74752e64fd28b5c1f48fb238273aa17fa27df0413cf6c7270a907fa592",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase65_B6_deepsets.py": {
+  "frozen": true,
+  "original_sha256": "f328ff6d95128968818ab09532c36273083bd104694939efe27bb291dbb2a126",
+  "published_sha256": "8af8a752e2f545124e2f721ea34bcbb384c0913876e42adaa69f00d102e54b68",
+  "edited": "comments and docstrings"
+ },
+ "phase70_cace_main.py": {
+  "frozen": true,
+  "original_sha256": "94793c081aa4df8b9c26fa35baacaeaee6de0d3476ecc9f58a3fedf4a4054378",
+  "published_sha256": "0e0e41193287258026bcb6b27b4f66d55fc6e92827ce9aa48228049365fc47e7",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase71_cace_robustness.py": {
+  "frozen": false,
+  "original_sha256": "f007cff739bbb5b5094151a1c9bba75d9d5d2fc755ccba3324b711a2698e03bd",
+  "published_sha256": "5e428cb4d675bf6882a204b1341e4a66e7c9044422fe4cd214f060e68f3d5aee",
+  "edited": "comments and docstrings"
+ },
+ "phase72_cace_perturbation.py": {
+  "frozen": false,
+  "original_sha256": "2386ae837dc338a830a6df6c1967b40abc6351225955a945f9bcce1e3b926c07",
+  "published_sha256": "6948bb906703a3cc3a85bc26a87bdf1878baf99b2c0ea9c7e8d1af7c010943e6",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase73_cace_report.py": {
+  "frozen": false,
+  "original_sha256": "29539428c2cd293ebb2a23417e3a3b9cc7d1aae59c9c6a7a89dc72caf81135ee",
+  "published_sha256": "80f0b64ac5abec1a1a7e676ba9652a72c5907ba61661af7a4b042ea8b782b63a",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase74_freeze_protocol.py": {
+  "frozen": false,
+  "original_sha256": "31a665f645117aebe7cc9ba2c6e57f5f50c61b63865662789cec87bf476d05a4",
+  "published_sha256": "fba236a8869a1aca0ec8016ae505651a33d2b0137b23dfee5bc6c3dcf2165073",
+  "edited": "comments and docstrings"
+ },
+ "phase80_gse316832_prepare.py": {
+  "frozen": true,
+  "original_sha256": "5a6b92d62a2064e7c733fcee53887ff07654464a3ba1f3c5f35b9004042dda4b",
+  "published_sha256": "39d2053db9b6bb3fc751634f01ea5a05afd6e986acb7fb4868d75605f07a50e2",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase81_external_eval.py": {
+  "frozen": true,
+  "original_sha256": "5a6d6c2656ac7618b40ea61e51a9d44d09446dcd46ad0fbe87d557e4fdd30c3e",
+  "published_sha256": "b90c132f4f49561c4f2a84aa5c8aa10291db3cacf34aec2183566659690d3e9d",
+  "edited": "comments, docstrings and message text"
+ },
+ "phase82_verification_signoff.py": {
+  "frozen": false,
+  "original_sha256": "f33e89189ed744bb2409701afba79b4f2f04da9b35d52761fcb9ec79f46825cf",
+  "published_sha256": "f33e89189ed744bb2409701afba79b4f2f04da9b35d52761fcb9ec79f46825cf",
+  "edited": "none"
+ },
+ "phase84_cell_quality.py": {
+  "frozen": true,
+  "original_sha256": "5c9d3005f8d10dcf68a74e497fa9f41579903090e30780349d015db6305b7b44",
+  "published_sha256": "5c9d3005f8d10dcf68a74e497fa9f41579903090e30780349d015db6305b7b44",
+  "edited": "none"
+ },
+ "phase85_make_legacy_alias.py": {
+  "frozen": true,
+  "original_sha256": "7c3225838cac429063206ecf3e9f73109c465863719aaeaf9bca8b9a0f3969dd",
+  "published_sha256": "7c3225838cac429063206ecf3e9f73109c465863719aaeaf9bca8b9a0f3969dd",
+  "edited": "none"
+ },
+ "phase86_nonlesional_alias.py": {
+  "frozen": false,
+  "original_sha256": "1c522db90778c4bb4901e79fb4d254a84dc8ec936438258b41a3078c06b6dfa2",
+  "published_sha256": "730e9605fc7b35380171c15cdef0bb0e0089303690957274f4188a382a39a193",
+  "edited": "comments and docstrings"
+ },
+ "phase90_crosscohort_posthoc.py": {
+  "frozen": false,
+  "original_sha256": "6a5b409b3f23d5756d5f608db2b65c0761476f6b430c1f4c27964624f0214b1c",
+  "published_sha256": "3d964cb5863fc9ff54e55f2ed75093895ae9af357d2918beb3fb7f5aefec9882",
+  "edited": "comments and docstrings"
+ },
+ "phase91_paired_stats.py": {
+  "frozen": false,
+  "original_sha256": "1d85c2b743decbcee0e28062bb9a9e8c802614b0131026e59a33c44a323997aa",
+  "published_sha256": "b60c35c69f1be8744115207c717bf465cf748c1a379e82ab3348d27a2ba5477a",
+  "edited": "comments and docstrings"
+ },
+ "phase92_nonlesional_paired.py": {
+  "frozen": false,
+  "original_sha256": "a9dc2dfe303b4a0993408b81d720cc7bec27478b4c5fa0c56c1443fe0df676c6",
+  "published_sha256": "73b8a52c48e26187479f19d766153604eff87b6fe12fc1d8512cdadbc6f3b739",
+  "edited": "comments and docstrings"
+ },
+ "prep_utils.py": {
+  "frozen": true,
+  "original_sha256": "005f5b221171acfb12aefddf18d2846bd0f7e06886f3fcef8b7f09f963335b65",
+  "published_sha256": "7859fd53543c01fe76b1917225d2525a70b9a0fa93c499ce05cb6bc6f772c15d",
+  "edited": "comments and docstrings"
+ },
+ "stage2_lib.py": {
+  "frozen": true,
+  "original_sha256": "740a5b443e217e9b3b7d8a8200be80c83533558e6c50db2447af36706b82ddcc",
+  "published_sha256": "fda49c3560eecd2d3cb534888675501099a4c6a87941c51fee83176b858590db",
+  "edited": "comments and docstrings"
+ }
+}
