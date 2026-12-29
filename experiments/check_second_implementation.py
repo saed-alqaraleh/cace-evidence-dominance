@@ -1,12 +1,14 @@
 """Second implementation of the leave-pair-out experiment. Usage: AA_ROOT=... python check_second_implementation.py SRC_DIR RECORDED_CONTRIBUTIONS_CSV"""
 
-import sys
+import sys, json
+from pathlib import Path
 
 sys.path.insert(0, sys.argv[1])
 import numpy as np, pandas as pd, cace_lib as C, external_lib as E, warnings
 
 warnings.filterwarnings("ignore")
 from scipy.optimize import minimize
+from validation import check_values
 
 dev = C.load_real("GSE212447", controls="punch", drop_types=["Mast_cell"])
 ext = C.load_real("GSE316832", controls="all", types=dev.types, drop_types=["Mast_cell"])
@@ -14,9 +16,11 @@ r = ext.represent(np.arange(len(ext.b)))
 N, S, y = r["N"], r["S"], ext.y
 rec = pd.read_csv(sys.argv[2])
 rec = rec[rec.model == "CACE primary"].set_index("biopsy").logit
-for k in (50.0, 49.0):
-    p = E.cace_predict(dev, ext, dict(kappa=k))[1]["eta"]
-    print("kappa", k, "max diff to record", abs(p - rec.reindex(ext.meta.index).values).max())
+assert ext.B == 23 and set(rec.index) == set(ext.meta.index) and rec.index.is_unique
+p = E.cace_predict(dev, ext, dict(kappa=50.0))[1]["eta"]
+delta = check_values(p, rec.reindex(ext.meta.index).values, atol=1e-5, label="Frozen CACE logits")
+print("Frozen CACE: maximum absolute logit deviation", delta)
+expected = json.loads((Path(sys.argv[2]).parent / "experiment_results.json").read_text())["within_GSE316832"]
 
 
 # independent implementation of the model for leave-pair-out
@@ -53,10 +57,14 @@ def fit(tr, te, comp, state):
 
 
 i1, i0 = np.where(y == 1)[0], np.where(y == 0)[0]
-for n, c, s in (("CACE", 1, 1), ("Composition", 1, 0), ("State", 0, 1)):
+for n, c, s in (("CACE", 1, 1), ("Composition only", 1, 0), ("State only", 0, 1)):
     k = 0
     for i in i1:
         for j in i0:
-            v = fit(np.array([q for q in range(23) if q not in (i, j)]), [i, j], c, s)
+            v = fit(np.array([q for q in range(ext.B) if q not in (i, j)]), [i, j], c, s)
             k += v[0] > v[1]
-    print(n, k, "/132")
+    total = len(i1) * len(i0)
+    assert total == expected[n]["pairs"], f"{n}: pair count"
+    assert k == expected[n]["correct"], f"{n}: {k} correct, expected {expected[n]['correct']}"
+    print(n, k, "/", total)
+print("PASS: independent leave-pair-out counts match all three recorded models.")

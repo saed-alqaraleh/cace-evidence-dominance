@@ -60,4 +60,5 @@ for ax, (title, values) in zip(axes, panels):
     ax.tick_params(length=0)
     ax.spines[["top", "right", "left"]].set_visible(False)
 for extension in ("pdf", "svg", "png"):
-    fig.savefig(FIGURES / f"overview.{extension}", dpi=200, facecolor="white")
+    metadata = {"Software": None} if extension == "png" else {}
+    fig.savefig(FIGURES / f"overview.{extension}", dpi=200, facecolor="white", metadata=metadata)

@@ -1,4 +1,4 @@
-# Reproducibility
+# Reproducibility and provenance
 
 ## Scope
 
@@ -20,9 +20,24 @@
 | Preprocessing, annotation, CACE and the refitting experiments | Public GEO files, about 1 GB | [`experiments/README.md`](../experiments/README.md) |
 | Model code on simulated data | None | [`pipeline/README.md`](../pipeline/README.md) |
 
-Run from the public GEO files, the pipeline reproduces the recorded external logits of the four CACE variants (primary, hard gate, composition only, state only) exactly, and the development predictions at their reported precision. The code of the reference models (XGBoost, pseudobulk, concatenation, Deep Sets) and of the secondary runs is included in `pipeline/`; their saved predictions and metrics are used here without a new run.
+The saved-results workflow is verified automatically on Python 3.13. The raw-data workflow is separate: it provides preprocessing, annotation, four CACE variants and the refitting experiments, with numerical checks against the recorded logits and pair counts. The reference-model and secondary-run source code is included in `pipeline/`; their saved predictions and metrics are used by the self-contained workflow without refitting. The original experiments used Python 3.12.3. See [the GEO instructions](../experiments/README.md) for their environment and inputs.
 
 Figures use the Liberation Sans font (`fonts-liberation` on Debian and Ubuntu).
+
+## Source data
+
+| Cohort | Source | Primary evaluation |
+|---|---|---|
+| Development | [GSE212447](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212447) — Ober-Reynolds et al., *Nature Genetics* (2023), [DOI](https://doi.org/10.1038/s41588-023-01445-4) | 4 AA, 3 punch controls |
+| External | [GSE316832](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316832) — Hu et al., *Journal of Allergy and Clinical Immunology* (2026), [DOI](https://doi.org/10.1016/j.jaci.2026.02.014) | 12 lesional AA, 11 healthy controls |
+
+The original expression matrices are distributed by GEO, not redistributed here. Sample identifiers and diagnosis labels in the derived tables are based on the source records. Cite the original studies when using their data. See the [data dictionary](../data/README.md) for the included variables, secondary biopsies and controls.
+
+## Results overview
+
+![AUROC of composition-only, state-only and combined models under frozen transfer and within-cohort leave-pair-out refitting](../figures/overview.png)
+
+*AUROC with 95% donor-bootstrap intervals, for the separately fitted composition-only and state-only models and their combined model. The left panel uses frozen cross-cohort scores; the right panel uses post hoc within-cohort leave-pair-out results. These are model comparisons, distinct from ranking the individual terms of the full model. In the frozen full model, the state term alone orders 98/132 case–control pairs (AUROC 0.742); the separately fitted state-only model has AUROC 0.758.*
 
 ## Evaluation protocol
 
@@ -32,6 +47,10 @@ Figures use the Liberation Sans font (`fonts-liberation` on Debian and Ubuntu).
 | 17 November 2026, 23:59:07 | Protocol frozen: configuration, gene modules, marker panels and script checksums | `pipeline/cace_frozen_protocol.json` |
 | 18 November 2026, 00:06:27 | External evaluation completed; computation time 280.5 s | `pipeline/external_config.json` |
 
-The evaluation script verifies the checksum of every frozen file before scoring and stops if an external result already exists. Eight models were scored under this protocol, with the composition-only and state-only models specified in advance as interpretation arms.
+The original evaluation script verifies the checksum of every frozen file before scoring and stops if an external result already exists. The original freeze and evaluation records are preserved; a new reproduction uses a fresh protocol record for the publication copies of the scripts. Eight models were scored under this protocol, with the composition-only and state-only models specified in advance as interpretation arms.
 
 The rank bounds, the pairwise audit and the other analyses in `analysis/` that extend the recorded metrics are post hoc and use the saved scores. The two refitting experiments, run on 29 December 2026 with unchanged settings, are also post hoc.
+
+## Research provenance and AI assistance
+
+The original experiments and original model training were conducted by Abdulrahman Basil Jiean. Saed Alqaraleh used Claude (Anthropic) and ChatGPT (OpenAI) for secondary analysis, drafting, editing, visualization and reproducibility support. Claude assisted in writing the secondary-analysis and verification code and executing the post hoc refitting experiments under Saed Alqaraleh's direction. The authors remain responsible for the scientific design, interpretation, code and reported results.

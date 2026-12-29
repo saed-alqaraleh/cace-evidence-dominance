@@ -1,4 +1,4 @@
-"""Compare values quoted in the article (left, as printed) with the regenerated results. Usage: python3 check_reported_values.py [output folder]"""
+"""Compare reference values from the manuscript analyses and supplementary experiments with the regenerated results. Usage: python3 check_reported_values.py [output folder]"""
 
 import sys, json
 import pandas as pd, numpy as np
