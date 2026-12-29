@@ -6,9 +6,28 @@
 
 Research code and derived data accompanying *Decomposing Composition and Cell-State Evidence Under Cross-Cohort Shift in Alopecia Areata Single-Cell Classification* by Abdulrahman Basil Jiean and Saed Alqaraleh, Mutah University.
 
-## Overview
+Patient-level classifiers built from single-cell measurements can draw on two distinct sources of evidence: the relative abundance of cell types and transcriptional states within those types. CACE (Composition-Aware Cell-type Evidence) makes these sources explicit in an additive model, enabling precise analysis of which evidence governs patient rankings and how that evidence behaves across cohorts.
 
-Patient-level classifiers built from single-cell measurements can draw on two distinct sources of evidence: the relative abundance of cell types and transcriptional states within those types. CACE (Composition-Aware Cell-type Evidence) makes these sources explicit in an additive model, enabling precise analysis of how they interact when predictions move between cohorts.
+## Research at a glance
+
+The frozen evaluation trains on seven scalp donors and scores 23 independent donors (12 AA and 11 healthy controls).
+
+| Research finding | Quantitative evidence |
+|---|---|
+| Composition governs the combined ranking | The full score follows composition in **245 of 253** external donor pairs. |
+| Exact rank bounds expose unequal influence | Across 1,352,078 allocations of 12 case labels, adding state changes AUROC by at most **0.061** in absolute value; adding composition changes it by up to **0.606**. |
+| Composition resolves conflicting evidence | The terms disagree on 67 of 132 case–control pairs; composition determines **63 of 67** conflicts. |
+| Cell state retains informative external rankings | The full model's state term orders 98 of 132 case–control pairs (AUROC **0.742**), versus 73 for the combined score (0.553). The separately fitted state-only model reaches **0.758**. |
+| Cell-type contributions localize ranking evidence | In a post hoc decomposition, the T-cell contribution within CACE reaches AUROC **0.848**. |
+| Within-cohort refitting reveals a similar pattern | Post hoc leave-pair-out refitting yields AUROC **0.727** for state alone, 0.402 for composition alone and 0.477 for the combined model. |
+
+![Donor-level AUROC under frozen cross-cohort transfer and within-cohort leave-pair-out refitting](figures/overview.png)
+
+*AUROC with 95% donor-bootstrap intervals. Left: models fitted in the development cohort and applied unchanged to the external cohort. Right: models refitted within the external cohort as a post hoc analysis. Component-based rankings in the table refer to the terms of the full model, whereas the figure compares separately fitted models. The state-only external result is exploratory (Holm-adjusted p = 0.149).*
+
+The complete predictions, uncertainty estimates, sensitivity analyses and refitting results are available in the [derived data](data/README.md) and [reproducibility guide](docs/REPRODUCIBILITY.md).
+
+## Framework
 
 ```mermaid
 flowchart LR
@@ -26,10 +45,6 @@ flowchart LR
 - **Exact rank bounds:** determine the maximum and minimum change in AUROC induced by a score component over every allocation of case labels of a fixed size.
 - **Pairwise evidence audit:** identify agreement, conflict and decision dominance between composition and cell state.
 - **Cross-cohort evaluation:** examine frozen predictions, sensitivity to sample processing, donor influence and complementary refitting experiments.
-
-The frozen evaluation trains on seven development donors and scores 23 independent donors. In the external cohort, the combined score follows the composition ordering in 245 of 253 donor pairs. Composition determines 63 of the 67 case–control conflicts between the two terms. Across all 1,352,078 allocations of 12 case labels, adding state can change AUROC by at most 0.061 in absolute value, whereas adding composition can change it by up to 0.606. These quantities describe the observed scores, not a guarantee of future diagnostic performance.
-
-The complete results, including state-only models, uncertainty estimates and the post hoc refitting experiments, are available in the [derived data](data/README.md) and [reproducibility guide](docs/REPRODUCIBILITY.md).
 
 ## Quick start
 

@@ -35,9 +35,7 @@ The original expression matrices are distributed by GEO, not redistributed here.
 
 ## Results overview
 
-![AUROC of composition-only, state-only and combined models under frozen transfer and within-cohort leave-pair-out refitting](../figures/overview.png)
-
-*AUROC with 95% donor-bootstrap intervals, for the separately fitted composition-only and state-only models and their combined model. The left panel uses frozen cross-cohort scores; the right panel uses post hoc within-cohort leave-pair-out results. These are model comparisons, distinct from ranking the individual terms of the full model. In the frozen full model, the state term alone orders 98/132 case–control pairs (AUROC 0.742); the separately fitted state-only model has AUROC 0.758.*
+The [main results preview](../README.md#research-at-a-glance) compares frozen cross-cohort transfer and post hoc within-cohort refitting. The underlying prediction scores, model-level metrics and interval estimates are described in the [data dictionary](../data/README.md).
 
 ## Evaluation protocol
 
