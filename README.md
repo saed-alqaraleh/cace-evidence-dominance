@@ -2,7 +2,7 @@
 
 **Exact rank bounds · Pairwise evidence auditing · Cross-cohort evaluation**
 
-[![Reproducibility](https://github.com/saed-alqaraleh/cace-evidence-dominance/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/cace-evidence-dominance/actions/workflows/reproduce.yml) [![Python](https://img.shields.io/badge/Python-3.13-blue)](requirements.txt) [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue)](LICENSE) [![Derived data: CC BY 4.0](https://img.shields.io/badge/Derived%20data-CC%20BY%204.0-blue)](LICENSE-DATA)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25765537.svg)](https://doi.org/10.5281/zenodo.25765537) [![Reproducibility](https://github.com/saed-alqaraleh/cace-evidence-dominance/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/cace-evidence-dominance/actions/workflows/reproduce.yml) [![Python](https://img.shields.io/badge/Python-3.13-blue)](requirements.txt) [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue)](LICENSE) [![Derived data: CC BY 4.0](https://img.shields.io/badge/Derived%20data-CC%20BY%204.0-blue)](LICENSE-DATA)
 
 Research code and derived data accompanying *Decomposing Composition and Cell-State Evidence Under Cross-Cohort Shift in Alopecia Areata Single-Cell Classification* by Abdulrahman Basil Jiean and Saed Alqaraleh, Mutah University.
 
@@ -77,6 +77,6 @@ For detailed instructions, evaluation records and data provenance, see the [repr
 
 ## Citation and licence
 
-Citation metadata are available in [`CITATION.cff`](CITATION.cff) and [`CITATION.bib`](CITATION.bib).
+Version 1.0.1 is archived on Zenodo: [doi:10.5281/zenodo.25765537](https://doi.org/10.5281/zenodo.25765537). Citation metadata are available in [`CITATION.cff`](CITATION.cff) and [`CITATION.bib`](CITATION.bib).
 
 The original software is licensed under [MIT](LICENSE), and the released derived data and figures under [CC BY 4.0](LICENSE-DATA). Please cite this repository and the source studies when reusing the evidence. The repository contains research code and derived analytical outputs, not the manuscript or original expression matrices.
