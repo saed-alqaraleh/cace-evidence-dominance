@@ -1,2 +1,5 @@
 # Preserve repository bytes across operating systems for SHA-256 verification.
 * -text
+
+# These tables are generated reference outputs, not implementation source.
+reference/tables/*.tex linguist-generated=true

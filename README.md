@@ -60,7 +60,7 @@ python reproduce.py
 python -m pytest tests
 ```
 
-The workflow checks 189 reference values, verifies the derived statistics and tables, and regenerates 18 figures in `output/`. The automated tests additionally check data consistency, file integrity, model behavior and independent numerical calculations.
+The CPU workflow checks **189 reference values**, verifies the derived statistics and tables, and regenerates **18 figures** in `output/`. The **24 automated tests** cover data consistency, file integrity, model behavior and independent numerical calculations. The [SHA-256 inventory](SHA256SUMS) records the released file bytes.
 
 ## Repository structure
 
@@ -79,4 +79,4 @@ For detailed instructions, evaluation records and data provenance, see the [repr
 
 Citation metadata are available in [`CITATION.cff`](CITATION.cff) and [`CITATION.bib`](CITATION.bib).
 
-The original software is licensed under [MIT](LICENSE), and the released derived data and figures under [CC BY 4.0](LICENSE-DATA). The repository is intended for research use.
+The original software is licensed under [MIT](LICENSE), and the released derived data and figures under [CC BY 4.0](LICENSE-DATA). Please cite this repository and the source studies when reusing the evidence. The repository contains research code and derived analytical outputs, not the manuscript or original expression matrices.
